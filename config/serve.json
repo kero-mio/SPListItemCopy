@@ -1,0 +1,29 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://psychopathconsulting.sharepoint.com/sites/a_M365113/Lists/OJT/AllItems.aspx?debug=true&noredir=true&debugManifestsFile=https://localhost:4321/temp/build/manifests.js",
+      "customActions": {
+        "2420c986-0915-4528-a310-9d3097831a69": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "message": "ItemCopyAppCustomizer loaded"
+          }
+        }
+      }
+    },
+    "spListitemCopy": {
+      "pageUrl": "https://psychopathconsulting.sharepoint.com/sites/a_M365113/Lists/OJT/AllItems.aspx?debug=true&noredir=true&debugManifestsFile=https://localhost:4321/temp/build/manifests.js",
+      "customActions": {
+        "2420c986-0915-4528-a310-9d3097831a69": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "message": "ItemCopyAppCustomizer loaded"
+          }
+        }
+      }
+    }
+  }
+}

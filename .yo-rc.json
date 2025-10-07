@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": false,
+    "nodeVersion": "22.20.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "sp-listitem-copy",
+    "libraryId": "35ae9984-937a-45e4-b67c-aefee0ecd997",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "sp-listitem-copy",
+    "solutionShortDescription": "sp-listitem-copy description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "extension",
+    "extensionType": "ApplicationCustomizer"
+  }
+}

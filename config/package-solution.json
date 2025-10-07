@@ -1,0 +1,46 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "sp-listitem-copy-client-side-solution",
+    "id": "35ae9984-937a-45e4-b67c-aefee0ecd997",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "PlatcConsulting Inc.",
+      "websiteUrl": "https://www.platic.jp",
+      "privacyUrl": "https://www.platic.jp/Policy/Privacy-Policy/",
+      "termsOfUseUrl": "https://www.platic.jp/Policy/Terms-of-Service/",
+      "mpnId": "5106421"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "sp-listitem-copy description"
+      },
+      "longDescription": {
+        "default": "sp-listitem-copy description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "アイテムコピー",
+        "description": "リストアイテムをコピーし、アイテムを新規作成します。",
+        "id": "e7ddc3e6-2576-4166-a0e4-57f9f8285d84",
+        "version": "1.0.0.0",
+        "assets": {
+          "elementManifests": [
+            "elements.xml",
+            "ClientSideInstance.xml"
+          ]
+        }
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/sp-listitem-copy.sppkg"
+  }
+}
